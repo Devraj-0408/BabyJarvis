@@ -1,0 +1,65 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing:content-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items:  center;
+    min-height: 50vh;
+    flex-direction: column;
+    background-color: black;
+}
+img{
+    width: 700px;
+}
+.btn-box{
+    background-image: url(ai-1.gif);
+    width: 150px;
+    height: 150px;
+    position: relative;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+button {
+    background-color: white;
+    padding: 13px;
+    border: 5px solid #008CF7;
+    border-radius: 50%;
+    font-size: 80px;
+    color: #008CF7;
+    cursor: pointer;
+    outline: none;
+    transition: 0.3s ease-in-out;
+    box-shadow: 0 0 15px rgba(0, 140, 247, 0.7), 
+        0 0 30px rgba(0, 140, 247, 0.5), 
+        0 0 45px rgba(0, 140, 247, 0.3);
+}
+
+button:hover {
+    box-shadow: 0 0 25px rgba(0, 140, 247, 1), 
+        0 0 50px rgba(0, 140, 247, 0.7), 
+        0 0 75px rgba(0, 140, 247, 0.5);
+    transform: scale(1.05);
+}
+h1{
+    font-family:serif;
+    font-size: 30px;
+    text-transform: uppercase;
+    text-align: center;
+    background: linear-gradient(to right,#ff6f6f,#d3c9f1,#487bff,#383346,#fa1b13);
+    background-size: 200px;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: animate-gradient 2.5s linear infinite;
+}
+@keyframes animate-gradient {
+    background-position:200%;
+}
+
+
